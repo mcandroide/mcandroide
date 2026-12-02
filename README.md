@@ -2,12 +2,12 @@
 <p align="center">
 <img alt="White and Black Minimalist Phone Mockup Instagram Story (1)" src="https://github.com/user-attachments/assets/ffd9f3d3-8dc0-4d23-8400-38bc02924d72" width="230"/>
 </p>
-<h2 align="center">Some projects</h2>
+
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/03e95f9a-dcb9-45a1-8e55-c825a11e4d86" height="270" />
-  <img src="https://github.com/user-attachments/assets/bfc82186-3a35-4855-ba97-1d61161aa6da" height="270" />
-  <img src="https://github.com/user-attachments/assets/53303cc5-fe35-49e7-8e46-cfb303beb787" height="270" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,js,dotnet,php,postgres,mysql,azure,nginx,linux,windows,apple,bootstrap,gulp,pug,sass&perline=10" />
+  </a>
 </p>
 
 <h2 align="center">Projects</h2>
